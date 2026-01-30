@@ -1,0 +1,431 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>bootstrap via cdn</title>
+  <link rel="stylesheet" href="/bootstrap-5.3.8-dist/css/bootstrap.min.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+</head>
+
+<body>
+  <style>
+    @media (max-width:420px){
+      .carousel-item>img{
+        width: 100%;
+        height: 50vh;
+        object-fit: cover;
+      }
+    }
+    .navbar{
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+    }
+    html{
+      scroll-behavior: smooth;
+    }
+  </style>
+  <!-- navbar -->
+  <nav class="navbar navbar-expand-lg bg-warning py-3">
+    <div class="container-fluid">
+      <a class="navbar-brand fs-3 fw-semibold" href="#">Drive Smart</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent"
+        aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarSupportedContent">
+        <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+          <li class="nav-item">
+            <a class="nav-link active" aria-current="page" href="#">Home</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="#about">About Us</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="#service">Our Services</a>
+          </li>
+          <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+              Categories
+            </a>
+            <ul class="dropdown-menu">
+              <li><a class="dropdown-item" href="#">Sedan</a></li>
+              <li>
+                <hr class="dropdown-divider">
+              </li>
+              <li><a class="dropdown-item" href="#">SUV's</a></li>
+              <li>
+                <hr class="dropdown-divider">
+              </li>
+              <li><a class="dropdown-item" href="#">Hatchback</a></li>
+              <li>
+                <hr class="dropdown-divider">
+              </li>
+              <li><a class="dropdown-item" href="#">Sports</a></li>
+              <li>
+                <hr class="dropdown-divider">
+              </li>
+              <li><a class="dropdown-item" href="#">Coupe</a></li>
+            </ul>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="#contact">Contact Us</a>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+  <!-- carousel -->
+  <div id="carouselExampleIndicators" class="carousel slide" data-bs-ride="carousel" data-bs-interval="2000">
+    <div class="carousel-indicators">
+      <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="0" class="active"
+        aria-current="true" aria-label="Slide 1"></button>
+      <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="1"
+        aria-label="Slide 2"></button>
+      <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="2"
+        aria-label="Slide 3"></button>
+      <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="3"
+        aria-label="Slide 3"></button>
+      <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="4"
+        aria-label="Slide 3"></button>
+      <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="5"
+        aria-label="Slide 3"></button>
+      <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="6"
+        aria-label="Slide 3"></button>
+
+    </div>
+    <div class="carousel-inner">
+      <div class="carousel-item active">
+        <img src="/SuperCar Killer.jpg" class="d-block w-100" alt="...">
+      </div>
+      <div class="carousel-item">
+        <img src="/2.jpg" class="d-block w-100" alt="...">
+      </div>
+      <div class="carousel-item">
+        <img src="/3.jpg" class="d-block w-100" alt="...">
+      </div>
+      <div class="carousel-item">
+        <img src="/4.jpg" class="d-block w-100" alt="...">
+      </div>
+      <div class="carousel-item">
+        <img src="/5.jpg" class="d-block w-100" alt="...">
+      </div>
+      <div class="carousel-item">
+        <img src="/6.jpg" class="d-block w-100" alt="...">
+      </div>
+      <div class="carousel-item">
+        <img src="/7.jpg" class="d-block w-100" alt="...">
+      </div>
+    </div>
+    <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleIndicators"
+      data-bs-slide="prev">
+      <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+      <span class="visually-hidden">Previous</span>
+    </button>
+    <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleIndicators"
+      data-bs-slide="next">
+      <span class="carousel-control-next-icon" aria-hidden="true"></span>
+      <span class="visually-hidden">Next</span>
+    </button>
+  </div>
+
+  <!-- about -->
+
+  <section id="about" class="about my-5">
+    <div>
+      <h1 class="text-center">About Us</h1>
+      <hr class="w-25 mx-auto border-danger border-3">
+    </div>
+    <div class="container">
+      <div class="row">
+        <div class="col-sm-12 col-md-6 col-12">
+          <h1>What Should You Know About Us?</h1>
+          <p>At Drive Smart, we make car buying simple, transparent, and exciting. we offer the best vehicles, honest
+            advice,
+            unbeatable prices and outstanding service-so you drive smarter!</p>
+          <button type="button" class="btn btn-warning fw-semibold mb-4 mt-3">Read More About Us</button>
+          <div class="accordion" id="accordionExample">
+            <div class="accordion-item">
+              <h2 class="accordion-header">
+                <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#collapseOne"
+                  aria-expanded="true" aria-controls="collapseOne">
+                  Why Choose Us
+                </button>
+              </h2>
+              <div id="collapseOne" class="accordion-collapse collapse show" data-bs-parent="#accordionExample">
+                <div class="accordion-body">
+                  <strong>Why Choose Us.</strong> Drive Smart provides expert guidance, modern learning methods, and a
+                  learner-focused approach.
+                  We focus on safety, confidence, and real-world driving skills.
+                  Our goal is to help every driver become responsible and road-ready.
+                </div>
+              </div>
+            </div>
+            <div class="accordion-item">
+              <h2 class="accordion-header">
+                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                  data-bs-target="#collapseTwo" aria-expanded="false" aria-controls="collapseTwo">
+                  Our Mission
+                </button>
+              </h2>
+              <div id="collapseTwo" class="accordion-collapse collapse" data-bs-parent="#accordionExample">
+                <div class="accordion-body">
+                  <strong>Our Mission.</strong> Our mission is to create skilled and confident drivers.
+                  We promote safe driving habits and traffic awareness.
+                  We aim to reduce road accidents through quality training.
+                </div>
+              </div>
+            </div>
+            <div class="accordion-item">
+              <h2 class="accordion-header">
+                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                  data-bs-target="#collapseThree" aria-expanded="false" aria-controls="collapseThree">
+                  Our Journey Timeline
+                </button>
+              </h2>
+              <div id="collapseThree" class="accordion-collapse collapse" data-bs-parent="#accordionExample">
+                <div class="accordion-body">
+                  <strong>Our Journey Timeline.</strong> Drive Smart started with a vision to improve driving education.
+                  Over time, we have trained hundreds of successful learners.
+                  Our journey continues with innovation and excellence.
+                </div>
+              </div>
+            </div>
+            <div class="accordion-item">
+              <h2 class="accordion-header">
+                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                  data-bs-target="#collapsefour" aria-expanded="false" aria-controls="collapsefour">
+                  Community and Social Responsibility
+                </button>
+              </h2>
+              <div id="collapsefour" class="accordion-collapse collapse" data-bs-parent="#accordionExample">
+                <div class="accordion-body">
+                  <strong>Community and Social Responsibility.</strong> We actively promote road safety awareness in our
+                  community.
+                  We support responsible driving through education and campaigns.
+                  Our focus is building a safer environment for everyone.
+                </div>
+              </div>
+            </div>
+            <div class="accordion-item">
+              <h2 class="accordion-header">
+                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                  data-bs-target="#collapsefive" aria-expanded="false" aria-controls="collapsefive">
+                  Our Vision
+                </button>
+              </h2>
+              <div id="collapsefive" class="accordion-collapse collapse" data-bs-parent="#accordionExample">
+                <div class="accordion-body">
+                  <strong>Our Vision.</strong> Our vision is to become a trusted name in driving education.
+                  We aim to shape safer roads and smarter drivers.
+                  We look forward to a future with responsible mobility.
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="col-sm-12 col-md-6 col-12">
+          <img src="/about.jpg" alt="" class="img-thumbnail img-fluid">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- services -->
+
+  <section id="service" class="services my-5 bg-light">
+    <div>
+      <h1 class="text-center">Our Services</h1>
+      <hr class="w-25 mx-auto border-3 border-danger">
+    </div>
+    <div class="container">
+      <div class="row">
+        <div class="col">
+          <div class="row g-3">
+            <div class="col-sm-12 col-4 col-md-4">
+              <div class="card">
+                <div class="card-body">
+                  <i class="bi bi-brush-fill text-danger fs-3"></i>
+                  <h5 class="card-title">Car Sales</h5>
+                  <p class="card-text">We offer quality vehicles with reasonable prices, documents, and
+                    customer support.</p>
+                  <a href="#" class="btn btn-primary">Go somewhere</a>
+                </div>
+              </div>
+            </div>
+            <div class="col-sm-12 col-4 col-md-4">
+              <div class="card">
+                <div class="card-body">
+                  <i class="bi bi-bag-check text-danger fs-3"></i>
+                  <h5 class="card-title">Car Buying Assistance</h5>
+                  <p class="card-text">We guide you in choosing the right car based on budget, needs, and preferences.
+                  </p>
+                  <a href="#" class="btn btn-primary">Go somewhere</a>
+                </div>
+              </div>
+            </div>
+            <div class="col-sm-12 col-4 col-md-4">
+              <div class="card">
+                <div class="card-body">
+                  <i class="bi bi-shield-check text-danger fs-3"></i>
+                  <h5 class="card-title">Car Financing</h5>
+                  <p class="card-text">Flexible financing options with easy installments, low rates, and banking
+                    facility.</p>
+                  <a href="#" class="btn btn-primary">Go somewhere</a>
+                </div>
+              </div>
+            </div>
+            <div class="col-sm-12 col-4 col-md-4">
+              <div class="card">
+                <div class="card-body">
+                  <i class="bi bi-fuel-pump-fill text-danger fs-3"></i>
+                  <h5 class="card-title">Car Inspection & Certification</h5>
+                  <p class="card-text">Detailed vehicle inspection ensuring safety and performance before
+                    purchase or sale.</p>
+                  <a href="#" class="btn btn-primary">Go somewhere</a>
+                </div>
+              </div>
+            </div>
+            <div class="col-sm-12 col-4 col-md-4">
+              <div class="card">
+                <div class="card-body">
+                  <i class="bi bi-tools text-danger fs-3"></i>
+                  <h5 class="card-title">maintenance & Servicing</h5>
+                  <p class="card-text">Professional maintenance services to keep your vehicle reliable, efficient, and
+                    road-ready.</p>
+                  <a href="#" class="btn btn-primary">Go somewhere</a>
+                </div>
+              </div>
+            </div>
+            <div class="col-sm-12 col-4 col-md-4">
+              <div class="card">
+                <div class="card-body">
+                  <i class="bi bi-car-front-fill text-danger fs-3"></i>
+                  <h5 class="card-title">Car Exchange</h5>
+
+                  <p class="card-text">Hassle-free car exchange with fair valuation and smooth upgrade process
+                    guaranteed.</p>
+                  <a href="#" class="btn btn-primary">Go somewhere</a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- team -->
+
+  <section id="team" class="team my-2">
+    <div>
+      <h1 class="text-center">Our Passionate Team Members</h1>
+      <hr class="w-50 border-danger border-3 mx-auto">
+    </div>
+    <div class="container">
+      <div class="row">
+        <div class="col-md-4 col-sm-12 col-12">
+          <div class="card">
+            <img src="/team1.jpg" class="card-img-top rounded-circle" alt="...">
+            <div class="card-body">
+              <h5 class="card-title">Alex Thompson</h5>
+              <p class="card-text">Alex is our energetic Sales Manager with over 10 years of experience in the
+                automotive Industry. He listens to your needs and helps find the perfect car that fits your budjet and
+                lifestyle effortlessly.</p>
+              <a href="#" class="btn btn-primary">Contact Him</a>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-4 col-sm-12 col-12">
+          <div class="card">
+            <img src="/team2.jpg" class="card-img-top rounded-circle" alt="...">
+            <div class="card-body">
+              <h5 class="card-title">Ryan Brooks</h5>
+              <p class="card-text">Ryan leads our service team as Service Head. A certified automotive expert, he
+                ensures every vehicle gets top-quality maintenance , repairs, and care to keep you driving safely and
+                smoothly.</p>
+              <a href="#" class="btn btn-primary">Contact Him</a>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-4 col-sm-12 col-12">
+          <div class="card">
+            <img src="/team3.jpg" class="card-img-top rounded-circle" alt="...">
+            <div class="card-body">
+              <h5 class="card-title">Sophia Bennett</h5>
+              <p class="card-text">Sophia is our friendly Customer Relations Manager. She handles all your queries,
+                follows up after sales, and makes sure your entire experience with Drive Smart is smooth and satisfying.
+              </p>
+              <a href="#" class="btn btn-primary">Contact Her</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- contact -->
+
+  <section id="contact" class="contact my-5 bg-light pb-3">
+    <div>
+      <h1 class="text-center">Contact With Us</h1>
+      <hr class="w-25 mx-auto border-danger border-3">
+    </div>
+    <div class="container">
+      <div class="row  g-3">
+        <div class="col-md-6 col-12">
+          <form>
+            <div class="mb-3">
+              <label for="exampleInputEmail1" class="form-label">Email address</label>
+              <input type="email" class="form-control" id="exampleInputEmail1" aria-describedby="emailHelp">
+              <div id="emailHelp" class="form-text">We'll never share your email with anyone else.</div>
+            </div>
+            <div class="mb-3">
+              <label for="exampleInputPassword1" class="form-label">Your Name</label>
+              <input type="text" class="form-control" id="exampleInputPassword1">
+            </div>
+            <label for="" class="mb-1">Select Your Country</label>
+            <select class="form-select mt-4" aria-label="Default select example">
+              <option selected>Where are You From?</option>
+              <option value="1">Pakistan</option>
+              <option value="2">India</option>
+              <option value="3">Bangladesh</option>
+            </select>
+            <div class="mb-3">
+              <label for="exampleFormControlTextarea1" class="form-label mt-4">Enter Your Message Here</label>
+              <textarea class="form-control" id="exampleFormControlTextarea1" rows="3"></textarea>
+            </div>
+            <div class="mb-3 form-check">
+              <input type="checkbox" class="form-check-input" id="exampleCheck1">
+              <label class="form-check-label" for="exampleCheck1">Confirm</label>
+            </div>
+            <button type="submit" class="btn btn-primary">Submit</button>
+          </form>
+        </div>
+        <div class="col-md-6 col-12">
+          <div class="ratio ratio-1x1">
+          <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3616.5340499916506!2d67.06268877393984!3d24.9819629403876!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3eb340e584b891c3%3A0x29b2cbc198ba2dbd!2sAptech%20Computer%20Education%20North%20Karachi%20Center!5e0!3m2!1sen!2s!4v1766251415332!5m2!1sen!2s" width="600" height="500" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  
+  <!-- footer -->
+
+  <footer class="bg-warning text-center p-2 fs-6 text-primary">
+<div>
+  <i class="bi bi-facebook"></i>
+  <i class="bi bi-messenger"></i>
+  <i class="bi bi-meta"></i>
+  <i class="bi bi-whatsapp text-success"></i>
+  <i class="bi bi-twitter"></i>
+</div>
+<p class="fw-semibold">&copy; 2025 Drive Smart. Developed By Zain Khurram. All Rights Reserved.</p>
+</footer>
+  <script src="/bootstrap-5.3.8-dist/js/bootstrap.bundle.min.js"></script>
+</body>
+
+</html>
